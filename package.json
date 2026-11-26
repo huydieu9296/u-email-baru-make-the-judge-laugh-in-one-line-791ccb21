@@ -1,0 +1,11 @@
+{
+  "description": "One funny line to make the judge laugh: even the smart fridge knows (make.fun bounty entry)",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "u-email-baru-make-the-judge-laugh-in-one-line-791ccb21",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
